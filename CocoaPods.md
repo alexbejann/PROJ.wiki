@@ -50,6 +50,8 @@ deploy to trunk:
 PROJ-LibTIFF
 [CocoaPod Specs](https://github.com/CocoaPods/Specs/tree/b4ca408df55672d93b1a1fad02f6d6e385e5ca89/Specs/d/2/0/PROJ-LibTIFF/9.3.1)
 
+_NOTE: If you released a new version of the PROJ-LibTIFF dependencies don't forget to update your pod repo by running ```pod repo update``` before running the commands below, otherwise will fail._
+
 lint locally:
 
 ```pod lib lint PROJ-LibTIFF.podspec --use-libraries --allow-warnings```
