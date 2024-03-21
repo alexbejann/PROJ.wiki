@@ -52,12 +52,12 @@ PROJ-LibTIFF
 
 lint locally:
 
-```pod lib lint PROJ-LibTIFF.podspec```
+```pod lib lint PROJ-LibTIFF.podspec --use-libraries --allow-warnings```
 
 lint release:
 
-```pod spec lint PROJ-LibTIFF.podspec```
+```pod spec lint PROJ-LibTIFF.podspec --use-libraries --allow-warnings```
 
 deploy to trunk:
 
-```pod trunk push PROJ-LibTIFF.podspec```
+```pod trunk push PROJ-LibTIFF.podspec --use-libraries --allow-warnings```
